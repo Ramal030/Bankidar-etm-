@@ -1,0 +1,16 @@
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\bin\Debug\net9.0-windows\BankIdareetme.exe
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\bin\Debug\net9.0-windows\BankIdareetme.deps.json
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\bin\Debug\net9.0-windows\BankIdareetme.runtimeconfig.json
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\bin\Debug\net9.0-windows\BankIdareetme.dll
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\bin\Debug\net9.0-windows\BankIdareetme.pdb
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.Form1.resources
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.csproj.GenerateResource.cache
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.AssemblyInfo.cs
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.dll
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\refint\BankIdareetme.dll
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.pdb
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\BankIdareetme.genruntimeconfig.cache
+C:\Users\user\source\repos\BankIdareetme\BankIdareetme\obj\Debug\net9.0-windows\ref\BankIdareetme.dll
